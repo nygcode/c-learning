@@ -1,4 +1,4 @@
-/week1/*
-!/week1/*.c
+/week*/*
+!/week*/*.c
 /hello/*
 !/hello/*.c
